@@ -7,9 +7,9 @@ const normalData = {
         nav_contact: "Contacto",
         hero_title: "Hola, soy",
         hero_name: "Giovany Rendon",
-        hero_role: "Analista de Datos & Inteligencia de Negocios",
+        hero_role: "Analista de Datos & Reporting y Transformación de Información",
         hero_description:
-            "Profesional orientado al análisis de información y generación de reportes, con experiencia trabajando con datos operativos dentro de equipos tecnológicos.",
+            "Transformo registros dispersos y procesos manuales en reportes, dashboards e indicadores confiables. Combino Power BI, SQL, Python y Excel para limpiar, validar y automatizar datos, y muestro en este portafolio proyectos reales de ETL, informes automatizados con OCR y tableros operativos orientados a la toma de decisiones.",
         hero_cta: "Contáctame",
         skills_title: "Tecnologías",
         skills_subtitle: "Herramientas que domino",
@@ -28,12 +28,12 @@ const normalData = {
         footer_text: "© 2026 - Todos los derechos reservados",
         projects: [
             {
-                title: "Dashboard de Rendimiento Financiero",
-                desc: "Dashboard interactivo para analizar ventas, ganancias, márgenes y el impacto de los descuentos por país y producto. Construido con Power BI, SQL y Python para la limpieza e importación de datos.",
-                tech: "Power BI, SQL, Python, Pandas",
+                title: "Análisis Comercial: Ingresos, Top Productos y Cohortes",
+                desc: "Análisis comercial en MySQL 8.0: ingresos por región, top 5 productos por región con Window Functions y segmentación de clientes nuevos vs. recurrentes con CTEs. Proyecto 1 de 5 del portafolio de Analítica de Datos.",
+                tech: "MySQL, Window Functions, CTEs",
                 image:
-                    "https://res.cloudinary.com/girengri/image/upload/v1785807634/portafoliodata/fcotrqgbjyrzdkvwd0qq.png",
-                url: "https://github.com/girengri/financial-bi-dashboard",
+                    "https://res.cloudinary.com/girengri/image/upload/v1797295352/portafoliodata/rcajnawcnh05ld8nnnxy.png",
+                url: "https://github.com/girengri/01-sql-retail-analysis",
             },
             {
                 title: "Modelo Predictivo",
@@ -79,9 +79,9 @@ const normalData = {
         nav_contact: "Contact",
         hero_title: "Hi, I'm",
         hero_name: "Giovany Rendon",
-        hero_role: "Data Analyst & Business Intelligence",
+        hero_role: "Data Analyst & Reporting & Data Transformation",
         hero_description:
-            "Data  and  reporting  professional  with  experience  working  with  business  data,  documentation,  and  operational reporting within technology teams.",
+            "I transform scattered records and manual processes into reliable reports, dashboards, and KPIs. I combine Power BI, SQL, Python, and Excel to clean, validate, and automate data, and in this portfolio I showcase real projects involving ETL, OCR-automated reporting, and operational dashboards designed to support decision-making.",
         hero_cta: "Contact me",
         skills_title: "Tech Stack",
         skills_subtitle: "Tools I master",
@@ -100,12 +100,12 @@ const normalData = {
         footer_text: "© 2026 - All rights reserved",
         projects: [
             {
-                title: "Financial Performance Dashboard",
-                desc: "Interactive dashboard for analyzing sales, profit, margins, and discount impact across countries and products. Built with Power BI, SQL, and Python for data cleaning and import",
-                tech: "Power BI, MySQL, Python, Pandas",
+                title: "Commercial Analysis: Revenue, Top Products, and Cohorts",
+                desc: "Commercial analysis in MySQL 8.0: revenue by region, top 5 products by region using Window Functions, and segmentation of new vs. returning customers using CTEs. Project 1 of 5 in the Data Analytics portfolio.",
+                tech: "MySQL, Window Functions, CTEs",
                 image:
-                    "https://res.cloudinary.com/girengri/image/upload/v1785807634/portafoliodata/fcotrqgbjyrzdkvwd0qq.png",
-                url: "https://github.com/girengri/financial-bi-dashboard",
+                    "https://res.cloudinary.com/girengri/image/upload/v1797295352/portafoliodata/rcajnawcnh05ld8nnnxy.png",
+                url: "https://github.com/girengri/01-sql-retail-analysis",
             },
             {
                 title: "Predictive Model",

@@ -11,7 +11,7 @@ const Footer = () => {
             <div className={`container ${styles.footerContent}`}>
                 <p>{t("footer_text")}</p>
                 <div className={styles.socials}>
-                    <a href="https://www.linkedin.com/in/giovany-rendon96/" target="_blank" aria-label="LinkedIn">
+                    <a href="https://www.linkedin.com/in/giovany-rendon-grisales/" target="_blank" aria-label="LinkedIn">
                         <FaLinkedin size={28} />
                     </a>
                     <a href="https://github.com/girengri" target="_blank" aria-label="GitHub">

@@ -16,6 +16,7 @@ const SKILLS_NORMAL = [
     { id: "Git", label: "Git" },
     { id: "En", label: "English" },
     { id: "Pandas", label: "Pandas" },
+    { id: "Pq", label: "Power Query" },
 ];
 
 // 👇 Skills para modo QA
