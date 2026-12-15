@@ -36,11 +36,11 @@ const normalData = {
                 url: "https://github.com/girengri/01-sql-retail-analysis",
             },
             {
-                title: "Modelo Predictivo",
-                desc: "Predicción de demanda usando machine learning (Python).",
-                tech: "Python, Scikit-learn",
-                image: "🤖",
-                url: "#",
+                title: "Dashboard Comercial en Power BI: KPIs, UX/UI y Storytelling",
+                desc: "Dashboard ejecutivo conectado a MySQL con modelo estrella, medidas DAX, matriz con barras de datos, análisis de cohortes y drill-through para monitorear ingresos y ticket promedio por región.",
+                tech: "Power BI, DAX, MySQL",
+                image: "https://res.cloudinary.com/girengri/image/upload/v1797369131/portafoliodata/k8td5lpjjs4hpzar26xk.png",
+                url: "https://github.com/girengri/02-powerbi-commercial-dashboard",
             },
             {
                 title: "Análisis de Sentimiento",
@@ -108,10 +108,12 @@ const normalData = {
                 url: "https://github.com/girengri/01-sql-retail-analysis",
             },
             {
-                title: "Predictive Model",
-                desc: "Demand forecasting using machine learning (Python).",
-                tech: "Python, Scikit-learn",
-                image: "🤖",
+                title: "Commercial Dashboard in Power BI: KPIs, UX/UI & Storytelling",
+                desc: "Executive dashboard connected to MySQL featuring a star schema, DAX measures, matrix data bars, cohort analysis, and drill-through to monitor revenue and average ticket by region.",
+                tech: "Power BI, DAX, MySQL",
+                image:
+                    "https://res.cloudinary.com/girengri/image/upload/v1797369131/portafoliodata/k8td5lpjjs4hpzar26xk.png",
+                url: "https://github.com/girengri/02-powerbi-commercial-dashboard",
             },
             {
                 title: "Sentiment Analysis",
