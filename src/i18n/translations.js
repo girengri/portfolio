@@ -29,7 +29,7 @@ const normalData = {
         projects: [
             {
                 title: "Análisis Comercial: Ingresos, Top Productos y Cohortes",
-                desc: "Análisis comercial en MySQL 8.0: ingresos por región, top 5 productos por región con Window Functions y segmentación de clientes nuevos vs. recurrentes con CTEs. Proyecto 1 de 5 del portafolio de Analítica de Datos.",
+                desc: "Análisis comercial en MySQL 8.0: ingresos por región, top 5 productos por región con Window Functions y segmentación de clientes nuevos vs. recurrentes con CTEs.",
                 tech: "MySQL, Window Functions, CTEs",
                 image:
                     "https://res.cloudinary.com/girengri/image/upload/v1797295352/portafoliodata/rcajnawcnh05ld8nnnxy.png",
@@ -43,11 +43,11 @@ const normalData = {
                 url: "https://github.com/girengri/02-powerbi-commercial-dashboard",
             },
             {
-                title: "Análisis de Sentimiento",
-                desc: "Procesamiento de lenguaje natural para analizar tweets.",
-                tech: "Python, NLTK, Pandas",
-                image: "📝",
-                url: "#",
+                title: "Pipeline ETL en Python: Limpieza y Calidad de Datos",
+                desc: "Pipeline ETL con pandas que estandariza texto, elimina duplicados, corrige fechas mixtas, imputa nulos, aplica reglas de negocio y genera un reporte auditable de calidad de datos.",
+                tech: "Python, Pandas, ETL",
+                image: "https://res.cloudinary.com/girengri/image/upload/v1797441699/portafoliodata/oil7iadlqwye7eru4aov.png",
+                url: "https://github.com/girengri/03-python-etl-sales-clean",
             },
             {
                 title: "Análisis de Clientes",
@@ -101,7 +101,7 @@ const normalData = {
         projects: [
             {
                 title: "Commercial Analysis: Revenue, Top Products, and Cohorts",
-                desc: "Commercial analysis in MySQL 8.0: revenue by region, top 5 products by region using Window Functions, and segmentation of new vs. returning customers using CTEs. Project 1 of 5 in the Data Analytics portfolio.",
+                desc: "Commercial analysis in MySQL 8.0: revenue by region, top 5 products by region using Window Functions, and segmentation of new vs. returning customers using CTEs.",
                 tech: "MySQL, Window Functions, CTEs",
                 image:
                     "https://res.cloudinary.com/girengri/image/upload/v1797295352/portafoliodata/rcajnawcnh05ld8nnnxy.png",
@@ -116,10 +116,11 @@ const normalData = {
                 url: "https://github.com/girengri/02-powerbi-commercial-dashboard",
             },
             {
-                title: "Sentiment Analysis",
-                desc: "Natural language processing to analyze tweets.",
-                tech: "Python, NLTK, Pandas",
-                image: "📝",
+                title: "Python ETL Pipeline: Data Cleaning & Quality",
+                desc: "ETL pipeline built with pandas that standardizes text, removes duplicates, fixes mixed date formats, imputes nulls, applies business rules, and generates an auditable data quality report.",
+                tech: "Python, Pandas, ETL",
+                image: "https://res.cloudinary.com/girengri/image/upload/v1797441699/portafoliodata/oil7iadlqwye7eru4aov.png",
+                url: "https://github.com/girengri/03-python-etl-sales-clean",
             },
             {
                 title: "Customer Analytics",
