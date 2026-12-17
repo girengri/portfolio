@@ -50,11 +50,11 @@ const normalData = {
                 url: "https://github.com/girengri/03-python-etl-sales-clean",
             },
             {
-                title: "Análisis de Clientes",
-                desc: "Segmentación de clientes con clustering (K-Means) y visualización interactiva.",
-                tech: "Python, Pandas, Plotly",
-                image: "👥",
-                url: "#",
+                title: "Segmentación RFM y Análisis Estadístico con MySQL, Python y Power BI",
+                desc: "Pipeline que lee ventas desde MySQL, calcula métricas RFM y puntajes 1-5, segmenta clientes, valida diferencias con prueba t de Student y visualiza los segmentos en un dashboard ejecutivo en Power BI.",
+                tech: "MySQL, Python, Pandas, SciPy, Power BI",
+                image: "https://res.cloudinary.com/girengri/image/upload/v1797479126/portafoliodata/th1lr6bpdsdlmd9p4vmn.png",
+                url: "https://github.com/girengri/04-customer-rfm-abtest",
             },
             {
                 title: "Monitor de Ventas en Tiempo Real",
@@ -123,10 +123,11 @@ const normalData = {
                 url: "https://github.com/girengri/03-python-etl-sales-clean",
             },
             {
-                title: "Customer Analytics",
-                desc: "Customer segmentation with clustering (K-Means) and interactive visualization.",
-                tech: "Python, Pandas, Plotly",
-                image: "👥",
+                title: "RFM Segmentation & Statistical Analysis with MySQL, Python & Power BI",
+                desc: "End-to-end pipeline that reads sales from MySQL, computes RFM scores 1-5, segments customers, validates ticket differences with a Student's t-test, and visualizes segments in an executive Power BI dashboard.",
+                tech: "MySQL, Python, Pandas, SciPy, Power BI",
+                image: "https://res.cloudinary.com/girengri/image/upload/v1797479126/portafoliodata/th1lr6bpdsdlmd9p4vmn.png",
+                url: "https://github.com/girengri/04-customer-rfm-abtest",
             },
             {
                 title: "Real-Time Sales Monitor",
